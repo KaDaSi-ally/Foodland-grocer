@@ -1,0 +1,6 @@
+{
+  "name": "Foodland Grocer",
+  "description": "Daily groceries and monthly ration storefront for Foodland Grocer in Chandausi, Uttar Pradesh, serving Ganesh Colony and Guldehra Road with instant WhatsApp ordering.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
